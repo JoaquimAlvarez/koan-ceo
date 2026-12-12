@@ -1,7 +1,8 @@
-// KōAN Consumer App — Service Worker PWA v3 (Design Lock v1.1)
+// KōAN Consumer App — Service Worker PWA v4 (Design Lock v1.1 + Real Offline Rituals Cache)
 const CACHE_NAME = 'koan-app-v1-1-design-lock';
+const OFFLINE_RITUALS_CACHE = 'koan-offline-rituals-v1';
 
-self.addEventListener('install', (event) => {
+self.addEventListener('install', () => {
   self.skipWaiting();
 });
 
@@ -9,7 +10,13 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.map((k) => caches.delete(k))))
+      .then((keys) =>
+        Promise.all(
+          keys
+            .filter((k) => k !== OFFLINE_RITUALS_CACHE && k !== CACHE_NAME)
+            .map((k) => caches.delete(k))
+        )
+      )
       .then(() => self.clients.claim())
   );
 });
@@ -17,14 +24,24 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
-  if (url.origin !== self.location.origin) return;
 
-  // Network-first siempre sin retener HTML viejo para garantizar despliegues en caliente inmediatos
+  // 1. Check Offline Rituals Cache first for cross-origin R2 media (Airplane Mode)
+  if (url.origin !== self.location.origin) {
+    event.respondWith(
+      caches.open(OFFLINE_RITUALS_CACHE).then((cache) =>
+        cache.match(event.request).then((cached) => {
+          if (cached) return cached;
+          return fetch(event.request);
+        })
+      )
+    );
+    return;
+  }
+
+  // 2. Same-origin app shell: network-first so hot deploys apply immediately, with offline fallback
   event.respondWith(
     fetch(event.request, { cache: 'no-cache' })
-      .then((res) => {
-        return res;
-      })
+      .then((res) => res)
       .catch(() => caches.match(event.request))
   );
 });
