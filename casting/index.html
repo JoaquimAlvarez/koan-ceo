@@ -15,10 +15,10 @@
       --ink: #1E1A17;
       --muted: #6B6056;
       --gold: #B38038;
-      --gold-soft: rgba(179, 128, 56, 0.12);
+      --gold-soft: rgba(179, 128, 56, 0.14);
       --border: rgba(30, 26, 23, 0.10);
       --sage: #3D5A47;
-      --sage-soft: rgba(61, 90, 71, 0.10);
+      --sage-soft: rgba(61, 90, 71, 0.12);
       --radius: 18px;
     }
     * { box-sizing: border-box; }
@@ -33,12 +33,12 @@
     .wrap {
       max-width: 860px;
       margin: 0 auto;
-      padding: 28px 18px 64px;
+      padding: 24px 18px 64px;
     }
     header {
       text-align: center;
-      margin-bottom: 28px;
-      padding-bottom: 22px;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
       border-bottom: 1px solid var(--border);
     }
     .eyebrow {
@@ -47,49 +47,52 @@
       text-transform: uppercase;
       color: var(--gold);
       font-weight: 600;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
     h1 {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: clamp(30px, 5vw, 42px);
       font-weight: 500;
       margin: 0 0 8px;
-      letter-spacing: -0.01em;
     }
     .subtitle {
       color: var(--muted);
       font-size: 14px;
-      max-width: 600px;
+      max-width: 620px;
       margin: 0 auto;
+    }
+    .audio-tip {
+      background: #FFF9EE;
+      border: 1px solid rgba(179, 128, 56, 0.35);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: #5C4422;
     }
     .section-title {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 24px;
       font-weight: 500;
-      margin: 30px 0 6px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
+      margin: 28px 0 6px;
     }
     .section-sub {
       color: var(--muted);
       font-size: 13px;
-      margin: 0 0 16px;
+      margin: 0 0 14px;
     }
     .ref-card {
       background: linear-gradient(135deg, #25201B 0%, #171411 100%);
       color: #FAF8F5;
       border-radius: var(--radius);
-      padding: 18px 20px;
-      margin-bottom: 24px;
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 16px;
-      align-items: center;
+      padding: 20px;
+      margin-bottom: 22px;
       box-shadow: 0 12px 30px rgba(30, 26, 23, 0.14);
-    }
-    @media (max-width: 640px) {
-      .ref-card { grid-template-columns: 1fr; }
     }
     .ref-tag {
       display: inline-block;
@@ -97,7 +100,7 @@
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: #E2BE82;
-      background: rgba(226, 190, 130, 0.14);
+      background: rgba(226, 190, 130, 0.16);
       padding: 4px 10px;
       border-radius: 999px;
       margin-bottom: 8px;
@@ -105,26 +108,14 @@
     }
     .ref-card h2 {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 22px;
+      font-size: 24px;
       font-weight: 500;
-      margin: 0 0 4px;
+      margin: 0 0 6px;
     }
     .ref-card p {
-      margin: 0 0 12px;
-      font-size: 13px;
-      color: rgba(250, 248, 245, 0.78);
-    }
-    .ref-video {
-      width: 112px;
-      height: 170px;
-      border-radius: 12px;
-      object-fit: cover;
-      background: #000;
-      border: 1px solid rgba(226, 190, 130, 0.35);
-      justify-self: end;
-    }
-    @media (max-width: 640px) {
-      .ref-video { width: 100%; height: 220px; justify-self: stretch; }
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      color: rgba(250, 248, 245, 0.80);
     }
     .grid {
       display: grid;
@@ -137,7 +128,6 @@
       border-radius: var(--radius);
       padding: 18px 20px;
       box-shadow: 0 2px 10px rgba(30, 26, 23, 0.03);
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .card.featured {
       border-color: rgba(179, 128, 56, 0.55);
@@ -149,7 +139,7 @@
       align-items: flex-start;
       gap: 10px;
       flex-wrap: wrap;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
     .voice-name {
       font-family: 'Cormorant Garamond', Georgia, serif;
@@ -178,18 +168,72 @@
       color: var(--muted);
       margin: 0 0 14px;
     }
-    audio {
-      width: 100%;
-      height: 40px;
-      border-radius: 10px;
-      outline: none;
+    .player-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
     }
+    .play-btn {
+      appearance: none;
+      border: none;
+      background: var(--gold);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      min-width: 138px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.1s ease, background 0.15s ease;
+    }
+    .play-btn:hover { background: #9C6E2E; }
+    .play-btn:active { transform: scale(0.98); }
+    .play-btn.playing { background: var(--ink); }
+    .ref-card .play-btn { background: #E2BE82; color: #1E1A17; }
+    .ref-card .play-btn.playing { background: #FFFFFF; color: #1E1A17; }
+    .prog-wrap {
+      flex: 1;
+      min-width: 160px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .prog-track {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(30, 26, 23, 0.10);
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .ref-card .prog-track { background: rgba(255, 255, 255, 0.18); }
+    .prog-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--gold);
+      border-radius: 999px;
+      transition: width 0.12s linear;
+    }
+    .ref-card .prog-fill { background: #E2BE82; }
+    .time-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .ref-card .time-row { color: rgba(250, 248, 245, 0.72); }
     .actions {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-top: 10px;
+      margin-top: 12px;
       flex-wrap: wrap;
     }
     .btn {
@@ -207,7 +251,6 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: all 0.15s ease;
     }
     .btn:hover { background: #E9E1D6; }
     .btn-primary {
@@ -215,18 +258,10 @@
       color: #FAF8F5;
       border-color: var(--ink);
     }
-    .btn-primary:hover { background: #332C27; }
-    .btn-gold {
-      background: var(--gold);
-      color: #FFFFFF;
-      border-color: var(--gold);
-    }
-    .btn-gold:hover { background: #9C6E2E; }
     .btn:disabled { opacity: 0.55; cursor: wait; }
     .status-line {
       font-size: 12px;
       color: var(--muted);
-      margin-top: 8px;
       min-height: 18px;
     }
     .tester {
@@ -255,10 +290,9 @@
       font-family: inherit;
       font-size: 14px;
       color: var(--ink);
-      resize: vertical;
     }
     .note-box {
-      margin-top: 26px;
+      margin-top: 22px;
       padding: 16px 18px;
       border-radius: 14px;
       background: var(--surface);
@@ -269,7 +303,7 @@
     .note-box strong { color: var(--ink); }
     footer {
       text-align: center;
-      margin-top: 36px;
+      margin-top: 34px;
       font-size: 12px;
       color: var(--muted);
     }
@@ -278,42 +312,54 @@
 <body>
   <main class="wrap">
     <header>
-      <div class="eyebrow">KōAN Global · Audición Privada</div>
+      <div class="eyebrow">KōAN Global · Audición Privada · Audio Universal WAV</div>
       <h1>Casting de Voces de Kōan Sensei</h1>
       <p class="subtitle">
-        Pulsa <strong>Play</strong> directamente en cada muestra (sin inicio de sesión) y compáralas al instante con la voz original de <strong>Kai</strong>. Todas están dirigidas en español de España, tono más grave, sereno y ligeramente susurrante.
+        Pulsa <strong>▶ Escuchar</strong> en cada tarjeta. Todas las muestras están en formato universal <strong>WAV sin compresión</strong> (volumen normalizado) para que suenen en cualquier navegador, Mac o iPhone.
       </p>
     </header>
 
+    <div class="audio-tip">
+      <span>
+        <strong>¿Estás viéndolo dentro del navegador interno de Antigravity y sigue sin sonar?</strong> Ese visor puede estar silenciado a nivel de sistema: copia el enlace y ábrelo en <strong>Safari o Chrome</strong>.
+      </span>
+      <button class="btn" onclick="copyUrl(this)">Copiar enlace</button>
+    </div>
+
     <!-- REFERENCIA REAL DE KAI -->
     <section class="ref-card">
-      <div>
-        <span class="ref-tag">Referencia Original · 0 € por reproducción</span>
-        <h2>Kai — Voz real (Nadi Shodhana en R2)</h2>
-        <p>
-          Esta es la voz real de Kai que ya suena en el vídeo de respiración de la app. Úsala aquí mismo como referencia para elegir la voz interactiva de <strong>Kōan Sensei</strong> que más se le acerque.
-        </p>
-        <div style="font-size: 12px; color: #E2BE82;">
-          Pulsa Play en el vídeo para escuchar a Kai y luego compara abajo ↓
+      <span class="ref-tag">Referencia Original · 0 € por reproducción</span>
+      <h2>Kai — Voz real (extracto de Nadi Shodhana)</h2>
+      <p>
+        Voz original de Kai extraída del vídeo real de la app. Escúchala primero y compárala con cada candidata de abajo.
+      </p>
+      <div class="player-row" data-voice="kai_ref">
+        <button class="play-btn" onclick="toggleSample('kai_ref', this)">▶ Escuchar Kai</button>
+        <div class="prog-wrap">
+          <div class="prog-track" onclick="seekSample('kai_ref', event)">
+            <div class="prog-fill" id="fill-kai_ref"></div>
+          </div>
+          <div class="time-row">
+            <span id="state-kai_ref">Listo (WAV universal)</span>
+            <span id="time-kai_ref">0:00 / 0:18</span>
+          </div>
         </div>
       </div>
-      <video
-        class="ref-video"
-        controls
-        playsinline
-        preload="metadata"
-        poster="https://pub-90dc07fe02c3431b9140840cc3bb1b99.r2.dev/video/respiracion/nadi-shodhana-kai-thumb.jpg"
-        src="https://pub-90dc07fe02c3431b9140840cc3bb1b99.r2.dev/video/respiracion/nadi-shodhana-kai-respiracion-alterna.mp4">
-      </video>
+      <audio id="el-kai_ref" preload="auto">
+        <source src="audio/kai_ref.wav" type="audio/wav" />
+        <source src="audio/kai_ref.ogg" type="audio/ogg" />
+        <source src="audio/kai_ref.mp3" type="audio/mpeg" />
+      </audio>
     </section>
 
-    <!-- CANDIDATAS LISTAS YA (OPENAI WHISPERY ES-ES) -->
-    <h2 class="section-title">1. Voces listas para escuchar ahora mismo (OpenAI · Español de España)</h2>
+    <!-- 5 CANDIDATAS LISTAS -->
+    <h2 class="section-title">1. Voces listas para activar hoy (OpenAI · Español de España)</h2>
     <p class="section-sub">
-      Ya funcionan hoy mismo en producción sin añadir ninguna clave nueva ni coste extra de HeyGen.
+      Volumen normalizado y dirección más grave y susurrante. Cero coste de HeyGen.
     </p>
 
     <div class="grid">
+      <!-- ONYX -->
       <article class="card featured">
         <div class="card-top">
           <h3 class="voice-name">Onyx · Grave y susurrante</h3>
@@ -323,67 +369,135 @@
           </div>
         </div>
         <p class="desc">
-          El timbre masculino más profundo, pausado y susurrante de OpenAI. Muy cercano al registro grave y meditativo de Kai para mensajes de voz en el chat.
+          El timbre masculino más profundo, pausado y susurrante. Muy cercano al registro grave y meditativo de Kai para mensajes de voz.
         </p>
-        <audio controls preload="metadata" src="audio/onyx.mp3"></audio>
+        <div class="player-row" data-voice="onyx">
+          <button class="play-btn" onclick="toggleSample('onyx', this)">▶ Escuchar</button>
+          <div class="prog-wrap">
+            <div class="prog-track" onclick="seekSample('onyx', event)">
+              <div class="prog-fill" id="fill-onyx"></div>
+            </div>
+            <div class="time-row">
+              <span id="state-onyx">Listo (WAV universal)</span>
+              <span id="time-onyx">0:00 / 0:14</span>
+            </div>
+          </div>
+        </div>
+        <audio id="el-onyx" preload="auto">
+          <source src="audio/onyx.wav" type="audio/wav" />
+          <source src="audio/onyx.ogg" type="audio/ogg" />
+          <source src="audio/onyx.mp3" type="audio/mpeg" />
+        </audio>
         <div class="actions">
           <button class="btn" onclick="testLive('onyx', this)">Probar con mi frase de abajo</button>
           <span class="status-line" id="st-onyx"></span>
         </div>
       </article>
 
+      <!-- ASH -->
       <article class="card featured">
         <div class="card-top">
           <h3 class="voice-name">Ash · Profunda, cercana y susurrante</h3>
           <div class="badges">
             <span class="badge badge-gold">★ Top Voz en Directo</span>
-            <span class="badge badge-sage">Compatible Directo &lt;0,4 s + Chat</span>
+            <span class="badge badge-sage">Directo &lt;0,4 s + Chat</span>
           </div>
         </div>
         <p class="desc">
-          Voz masculina madura, templada y ligeramente rasgada/susurrante. Funciona tanto en <strong>conversación en directo (WebRTC &lt;0,4 s)</strong> como en respuestas de audio del chat.
+          Voz masculina madura, templada y ligeramente susurrante. Funciona tanto en <strong>Voz en Directo (&lt;0,4 s)</strong> como en respuestas de audio del chat.
         </p>
-        <audio controls preload="metadata" src="audio/ash.mp3"></audio>
+        <div class="player-row" data-voice="ash">
+          <button class="play-btn" onclick="toggleSample('ash', this)">▶ Escuchar</button>
+          <div class="prog-wrap">
+            <div class="prog-track" onclick="seekSample('ash', event)">
+              <div class="prog-fill" id="fill-ash"></div>
+            </div>
+            <div class="time-row">
+              <span id="state-ash">Listo (WAV universal)</span>
+              <span id="time-ash">0:00 / 0:16</span>
+            </div>
+          </div>
+        </div>
+        <audio id="el-ash" preload="auto">
+          <source src="audio/ash.wav" type="audio/wav" />
+          <source src="audio/ash.ogg" type="audio/ogg" />
+          <source src="audio/ash.mp3" type="audio/mpeg" />
+        </audio>
         <div class="actions">
           <button class="btn" onclick="testLive('ash', this)">Probar con mi frase de abajo</button>
           <span class="status-line" id="st-ash"></span>
         </div>
       </article>
 
+      <!-- BALLAD -->
       <article class="card">
         <div class="card-top">
           <h3 class="voice-name">Ballad · Íntima, suave y envolvente</h3>
           <div class="badges">
-            <span class="badge badge-sage">Compatible Directo &lt;0,4 s + Chat</span>
+            <span class="badge badge-sage">Directo &lt;0,4 s + Chat</span>
           </div>
         </div>
         <p class="desc">
-          Registro suave, calmado y muy cercano, con un punto susurrado y cálido. Ideal si buscas menos peso vocal que Onyx/Ash y máxima serenidad.
+          Registro suave, calmado y muy cercano, con un punto susurrado y cálido.
         </p>
-        <audio controls preload="metadata" src="audio/ballad.mp3"></audio>
+        <div class="player-row" data-voice="ballad">
+          <button class="play-btn" onclick="toggleSample('ballad', this)">▶ Escuchar</button>
+          <div class="prog-wrap">
+            <div class="prog-track" onclick="seekSample('ballad', event)">
+              <div class="prog-fill" id="fill-ballad"></div>
+            </div>
+            <div class="time-row">
+              <span id="state-ballad">Listo (WAV universal)</span>
+              <span id="time-ballad">0:00 / 0:15</span>
+            </div>
+          </div>
+        </div>
+        <audio id="el-ballad" preload="auto">
+          <source src="audio/ballad.wav" type="audio/wav" />
+          <source src="audio/ballad.ogg" type="audio/ogg" />
+          <source src="audio/ballad.mp3" type="audio/mpeg" />
+        </audio>
         <div class="actions">
           <button class="btn" onclick="testLive('ballad', this)">Probar con mi frase de abajo</button>
           <span class="status-line" id="st-ballad"></span>
         </div>
       </article>
 
+      <!-- ECHO -->
       <article class="card">
         <div class="card-top">
           <h3 class="voice-name">Echo · Barítono cálido y sereno</h3>
           <div class="badges">
-            <span class="badge badge-sage">Compatible Directo &lt;0,4 s + Chat</span>
+            <span class="badge badge-sage">Directo &lt;0,4 s + Chat</span>
           </div>
         </div>
         <p class="desc">
-          Barítono limpio, estable y sereno en español de España, dirigido ahora con ritmo más pausado y suave.
+          Barítono limpio, estable y sereno en español de España, con ritmo pausado y cercano.
         </p>
-        <audio controls preload="metadata" src="audio/echo.mp3"></audio>
+        <div class="player-row" data-voice="echo">
+          <button class="play-btn" onclick="toggleSample('echo', this)">▶ Escuchar</button>
+          <div class="prog-wrap">
+            <div class="prog-track" onclick="seekSample('echo', event)">
+              <div class="prog-fill" id="fill-echo"></div>
+            </div>
+            <div class="time-row">
+              <span id="state-echo">Listo (WAV universal)</span>
+              <span id="time-echo">0:00 / 0:10</span>
+            </div>
+          </div>
+        </div>
+        <audio id="el-echo" preload="auto">
+          <source src="audio/echo.wav" type="audio/wav" />
+          <source src="audio/echo.ogg" type="audio/ogg" />
+          <source src="audio/echo.mp3" type="audio/mpeg" />
+        </audio>
         <div class="actions">
           <button class="btn" onclick="testLive('echo', this)">Probar con mi frase de abajo</button>
           <span class="status-line" id="st-echo"></span>
         </div>
       </article>
 
+      <!-- CEDAR -->
       <article class="card">
         <div class="card-top">
           <h3 class="voice-name">Cedar · Voz actual (Referencia)</h3>
@@ -392,9 +506,25 @@
           </div>
         </div>
         <p class="desc">
-          La voz que estaba configurada hasta ahora (ya con la nueva dirección más susurrante), para que puedas comparar la diferencia frente a Onyx, Ash, Ballad y Echo.
+          La voz que estaba configurada hasta ahora (ya con la nueva dirección más susurrante), para comparar directamente.
         </p>
-        <audio controls preload="metadata" src="audio/cedar.mp3"></audio>
+        <div class="player-row" data-voice="cedar">
+          <button class="play-btn" onclick="toggleSample('cedar', this)">▶ Escuchar</button>
+          <div class="prog-wrap">
+            <div class="prog-track" onclick="seekSample('cedar', event)">
+              <div class="prog-fill" id="fill-cedar"></div>
+            </div>
+            <div class="time-row">
+              <span id="state-cedar">Listo (WAV universal)</span>
+              <span id="time-cedar">0:00 / 0:15</span>
+            </div>
+          </div>
+        </div>
+        <audio id="el-cedar" preload="auto">
+          <source src="audio/cedar.wav" type="audio/wav" />
+          <source src="audio/cedar.ogg" type="audio/ogg" />
+          <source src="audio/cedar.mp3" type="audio/mpeg" />
+        </audio>
         <div class="actions">
           <button class="btn" onclick="testLive('cedar', this)">Probar con mi frase de abajo</button>
           <span class="status-line" id="st-cedar"></span>
@@ -405,7 +535,7 @@
     <!-- CANDIDATAS GOOGLE AI GEMINI -->
     <h2 class="section-title">2. Propuesta Google AI (Gemini TTS · Graves y susurrantes)</h2>
     <p class="section-sub">
-      Son nuestras candidatas estrella en <strong>Google AI</strong> por ser más graves/susurrantes y <strong>5–8× más económicas</strong> que OpenAI Realtime (con capa gratuita en Google AI Studio). El backend <code>sensei-consumer</code> v13 ya las tiene programadas.
+      <strong>Enceladus</strong> (susurrante grave), <strong>Algenib</strong> (grave madura) y <strong>Charon</strong> (grave serena) ya están programadas en el backend (<code>sensei-consumer</code> v13) y son 5–8× más económicas. Solo necesitan guardar <code>GEMINI_API_KEY</code> gratuita en Supabase Secrets.
     </p>
 
     <div class="grid">
@@ -414,54 +544,38 @@
           <h3 class="voice-name">Enceladus · Breathy Lower (Susurrante y grave)</h3>
           <div class="badges">
             <span class="badge badge-gold">★ Favorita Google AI</span>
-            <span class="badge badge-muted">Gemini 2.5 Flash TTS</span>
           </div>
         </div>
-        <p class="desc">
-          Voz masculina de registro grave con aire/susurro natural («Breathy»). Es la más parecida al tono íntimo y meditativo de Kai en Google AI.
-        </p>
+        <p class="desc">Voz masculina grave con aire/susurro natural («Breathy»), la más cercana a Kai en Google AI.</p>
         <div class="actions">
           <button class="btn btn-primary" onclick="testLive('gemini:Enceladus', this)">Escuchar Enceladus aquí</button>
           <a class="btn" href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener">Abrir gratis en Google AI Studio ↗</a>
         </div>
         <div class="status-line" id="st-gemini-Enceladus"></div>
-        <audio id="audio-gemini-Enceladus" controls style="display:none; margin-top:10px;"></audio>
       </article>
 
       <article class="card">
         <div class="card-top">
           <h3 class="voice-name">Algenib · Gravelly Lower (Grave y madura)</h3>
-          <div class="badges">
-            <span class="badge badge-muted">Gemini 2.5 Flash TTS</span>
-          </div>
         </div>
-        <p class="desc">
-          Voz grave con textura aterciopelada («Gravelly»), presencia de hombre maduro sereno y muy natural en español de España.
-        </p>
+        <p class="desc">Grave con textura aterciopelada y presencia de hombre maduro sereno en español de España.</p>
         <div class="actions">
           <button class="btn btn-primary" onclick="testLive('gemini:Algenib', this)">Escuchar Algenib aquí</button>
           <a class="btn" href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener">Abrir gratis en Google AI Studio ↗</a>
         </div>
         <div class="status-line" id="st-gemini-Algenib"></div>
-        <audio id="audio-gemini-Algenib" controls style="display:none; margin-top:10px;"></audio>
       </article>
 
       <article class="card">
         <div class="card-top">
           <h3 class="voice-name">Charon · Informative Lower (Grave y magistral)</h3>
-          <div class="badges">
-            <span class="badge badge-muted">Gemini 2.5 Flash TTS</span>
-          </div>
         </div>
-        <p class="desc">
-          Grave, limpia, pausada y muy equilibrada; transmite serenidad y criterio sin perder calidez.
-        </p>
+        <p class="desc">Grave, limpia, pausada y muy equilibrada.</p>
         <div class="actions">
           <button class="btn btn-primary" onclick="testLive('gemini:Charon', this)">Escuchar Charon aquí</button>
           <a class="btn" href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener">Abrir gratis en Google AI Studio ↗</a>
         </div>
         <div class="status-line" id="st-gemini-Charon"></div>
-        <audio id="audio-gemini-Charon" controls style="display:none; margin-top:10px;"></audio>
       </article>
     </div>
 
@@ -469,51 +583,150 @@
     <section class="tester">
       <label for="custom-phrase">Probador de frase libre en directo</label>
       <textarea id="custom-phrase">Buenas noches. Deja que los hombros caigan despacio, inhala profundo por la nariz y cuéntame cómo te sientes hoy.</textarea>
-      <div style="font-size: 12px; color: var(--muted); margin-top: 8px;">
-        Edita el texto y pulsa <strong>«Probar con mi frase de abajo»</strong> en cualquiera de las voces superiores.
-      </div>
-      <audio id="live-player" controls style="display:none; margin-top:12px;"></audio>
-      <div class="status-line" id="live-status"></div>
+      <div class="status-line" id="live-status" style="margin-top:8px;"></div>
     </section>
 
     <div class="note-box">
-      <strong>Nota de costes (0 € en HeyGen):</strong> No se ha conectado ninguna clave de HeyGen a Supabase. Los vídeos de Kai en R2 tienen <strong>0 € por reproducción</strong>. Si quieres oír <strong>Enceladus / Algenib / Charon</strong> directamente dentro de esta página, solo dime <em>«conecta Gemini»</em> y guardamos tu <code>GEMINI_API_KEY</code> gratuita de Google AI Studio en Supabase Secrets.
+      <strong>Nota de costes (0 € en HeyGen):</strong> No se ha conectado ninguna clave de HeyGen a Supabase. Los vídeos y audios de Kai en R2 cuestan <strong>0 € por reproducción</strong>.
     </div>
 
-    <footer>
-      KōAN Global · Casting Oficial de Kōan Sensei · Solo uso interno de Dirección
-    </footer>
+    <footer>KōAN Global · Casting Oficial de Kōan Sensei · Audio WAV universal</footer>
   </main>
 
   <script>
     const ENDPOINT = 'https://owyfrsxybrcxxfatfacq.supabase.co/functions/v1/sensei-consumer';
     const ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93eWZyc3h5YnJjeHhmYXRmYWNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTMwMzE4MTEsImV4cCI6MjEwODYwNzgxMX0.nMHqVONDbjv2R6mnrU7mz-AoFnu3ijNKq1pC8TgDpdk';
 
-    // Ensure only one audio/video plays at a time
-    document.addEventListener('play', (e) => {
-      const target = e.target;
-      if (target.tagName !== 'AUDIO' && target.tagName !== 'VIDEO') return;
-      document.querySelectorAll('audio, video').forEach((el) => {
-        if (el !== target && !el.paused) el.pause();
+    const SAMPLES = ['kai_ref', 'onyx', 'ash', 'ballad', 'echo', 'cedar'];
+    let activeWebAudio = null;
+    let audioCtx = null;
+
+    function fmt(sec) {
+      if (!isFinite(sec) || sec < 0) return '0:00';
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return m + ':' + String(s).padStart(2, '0');
+    }
+
+    function stopAll(exceptId) {
+      if (activeWebAudio) {
+        try { activeWebAudio.stop(); } catch (_) {}
+        activeWebAudio = null;
+      }
+      SAMPLES.forEach((id) => {
+        if (id === exceptId) return;
+        const el = document.getElementById('el-' + id);
+        if (el && !el.paused) el.pause();
+        const row = document.querySelector('[data-voice="' + id + '"]');
+        if (row) {
+          const btn = row.querySelector('.play-btn');
+          if (btn) {
+            btn.classList.remove('playing');
+            btn.textContent = id === 'kai_ref' ? '▶ Escuchar Kai' : '▶ Escuchar';
+          }
+        }
       });
-    }, true);
+    }
+
+    SAMPLES.forEach((id) => {
+      const el = document.getElementById('el-' + id);
+      const fill = document.getElementById('fill-' + id);
+      const time = document.getElementById('time-' + id);
+      const state = document.getElementById('state-' + id);
+      if (!el) return;
+
+      el.addEventListener('timeupdate', () => {
+        const dur = el.duration || 1;
+        fill.style.width = Math.min(100, (el.currentTime / dur) * 100) + '%';
+        time.textContent = fmt(el.currentTime) + ' / ' + fmt(dur);
+      });
+      el.addEventListener('ended', () => {
+        const row = document.querySelector('[data-voice="' + id + '"]');
+        const btn = row && row.querySelector('.play-btn');
+        if (btn) {
+          btn.classList.remove('playing');
+          btn.textContent = id === 'kai_ref' ? '▶ Escuchar Kai' : '▶ Escuchar';
+        }
+        state.textContent = 'Finalizado · pulsa para repetir';
+      });
+      el.addEventListener('error', () => {
+        state.textContent = 'Error cargando audio HTML5 — reintentando vía WebAudio…';
+      });
+    });
+
+    async function playViaWebAudio(url, stateEl, btn, defaultLabel) {
+      const AudioContextCtor = window.AudioContext || window.webkitAudioContext;
+      if (!audioCtx) audioCtx = new AudioContextCtor();
+      if (audioCtx.state === 'suspended') await audioCtx.resume();
+      stateEl.textContent = 'Descargando WAV…';
+      const resp = await fetch(url);
+      const buf = await resp.arrayBuffer();
+      const decoded = await audioCtx.decodeAudioData(buf);
+      const src = audioCtx.createBufferSource();
+      src.buffer = decoded;
+      src.connect(audioCtx.destination);
+      activeWebAudio = src;
+      src.onended = () => {
+        btn.classList.remove('playing');
+        btn.textContent = defaultLabel;
+        stateEl.textContent = 'Finalizado';
+      };
+      btn.classList.add('playing');
+      btn.textContent = '⏸ Pausar';
+      stateEl.textContent = 'Reproduciendo (WebAudio WAV)…';
+      src.start(0);
+    }
+
+    async function toggleSample(id, btn) {
+      const el = document.getElementById('el-' + id);
+      const state = document.getElementById('state-' + id);
+      const defaultLabel = id === 'kai_ref' ? '▶ Escuchar Kai' : '▶ Escuchar';
+
+      if (btn.classList.contains('playing')) {
+        stopAll();
+        state.textContent = 'En pausa';
+        return;
+      }
+
+      stopAll(id);
+      try {
+        el.currentTime = el.ended ? 0 : el.currentTime;
+        state.textContent = 'Reproduciendo…';
+        btn.classList.add('playing');
+        btn.textContent = '⏸ Pausar';
+        await el.play();
+        state.textContent = 'Sonando ahora (si no oyes nada, abre el enlace en Safari/Chrome)';
+      } catch (err) {
+        try {
+          await playViaWebAudio('audio/' + id + '.wav', state, btn, defaultLabel);
+        } catch (err2) {
+          btn.classList.remove('playing');
+          btn.textContent = defaultLabel;
+          state.textContent = 'Bloqueado en este visor (' + err2.message + '). Abre el enlace en Safari o Chrome.';
+        }
+      }
+    }
+
+    function seekSample(id, e) {
+      const el = document.getElementById('el-' + id);
+      if (!el || !el.duration) return;
+      const rect = e.currentTarget.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      el.currentTime = ratio * el.duration;
+    }
 
     async function testLive(voice, btn) {
       const phrase = (document.getElementById('custom-phrase').value || '').trim();
       if (!phrase) return;
       const safeId = voice.replace(':', '-');
       const st = document.getElementById('st-' + safeId) || document.getElementById('live-status');
-      const isGemini = voice.startsWith('gemini:');
-      const targetAudio = isGemini
-        ? document.getElementById('audio-' + safeId)
-        : document.getElementById('live-player');
-
       const oldText = btn.textContent;
       btn.disabled = true;
-      btn.textContent = 'Generando audio…';
+      btn.textContent = 'Generando…';
       if (st) st.textContent = 'Sintetizando voz en español de España…';
 
       try {
+        stopAll();
         const res = await fetch(ENDPOINT, {
           method: 'POST',
           headers: {
@@ -532,18 +745,30 @@
           }
           return;
         }
-        const mime = data.mimeType || 'audio/mpeg';
-        const src = 'data:' + mime + ';base64,' + data.audioBase64;
-        targetAudio.src = src;
-        targetAudio.style.display = 'block';
-        await targetAudio.play();
+        const raw = atob(data.audioBase64);
+        const bytes = new Uint8Array(raw.length);
+        for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
+        const blob = new Blob([bytes], { type: data.mimeType || 'audio/mpeg' });
+        const blobUrl = URL.createObjectURL(blob);
+        const audio = new Audio(blobUrl);
+        await audio.play();
         if (st) st.textContent = 'Reproduciendo ' + voice + ' (' + (data.latencyMs || '?') + ' ms)';
       } catch (err) {
-        if (st) st.textContent = 'Error de conexión: ' + err.message;
+        if (st) st.textContent = 'Error: ' + err.message;
       } finally {
         btn.disabled = false;
         btn.textContent = oldText;
       }
+    }
+
+    function copyUrl(btn) {
+      const url = window.location.href;
+      navigator.clipboard?.writeText(url).then(() => {
+        btn.textContent = '✓ Enlace copiado';
+        setTimeout(() => { btn.textContent = 'Copiar enlace'; }, 2000);
+      }).catch(() => {
+        prompt('Copia este enlace para abrirlo en Safari o Chrome:', url);
+      });
     }
   </script>
 </body>
