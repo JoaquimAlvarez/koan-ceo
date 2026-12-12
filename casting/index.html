@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KōAN · Casting de Voces — Kōan Sensei</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-soft: #F2EDE6;
+      --ink: #1E1A17;
+      --muted: #6B6056;
+      --gold: #B38038;
+      --gold-soft: rgba(179, 128, 56, 0.12);
+      --border: rgba(30, 26, 23, 0.10);
+      --sage: #3D5A47;
+      --sage-soft: rgba(61, 90, 71, 0.10);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(30px, 5vw, 42px);
+      font-weight: 500;
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24px;
+      font-weight: 500;
+      margin: 30px 0 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-sub {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 16px;
+    }
+    .ref-card {
+      background: linear-gradient(135deg, #25201B 0%, #171411 100%);
+      color: #FAF8F5;
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: center;
+      box-shadow: 0 12px 30px rgba(30, 26, 23, 0.14);
+    }
+    @media (max-width: 640px) {
+      .ref-card { grid-template-columns: 1fr; }
+    }
+    .ref-tag {
+      display: inline-block;
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #E2BE82;
+      background: rgba(226, 190, 130, 0.14);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .ref-card h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 22px;
+      font-weight: 500;
+      margin: 0 0 4px;
+    }
+    .ref-card p {
+      margin: 0 0 12px;
+      font-size: 13px;
+      color: rgba(250, 248, 245, 0.78);
+    }
+    .ref-video {
+      width: 112px;
+      height: 170px;
+      border-radius: 12px;
+      object-fit: cover;
+      background: #000;
+      border: 1px solid rgba(226, 190, 130, 0.35);
+      justify-self: end;
+    }
+    @media (max-width: 640px) {
+      .ref-video { width: 100%; height: 220px; justify-self: stretch; }
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: 0 2px 10px rgba(30, 26, 23, 0.03);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card.featured {
+      border-color: rgba(179, 128, 56, 0.55);
+      box-shadow: 0 6px 22px rgba(179, 128, 56, 0.09);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .voice-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24px;
+      font-weight: 600;
+      margin: 0;
+      line-height: 1.15;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .badge-gold { background: var(--gold-soft); color: #8A5E1E; }
+    .badge-sage { background: var(--sage-soft); color: var(--sage); }
+    .badge-muted { background: var(--surface-soft); color: var(--muted); }
+    .desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0 0 14px;
+    }
+    audio {
+      width: 100%;
+      height: 40px;
+      border-radius: 10px;
+      outline: none;
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { background: #E9E1D6; }
+    .btn-primary {
+      background: var(--ink);
+      color: #FAF8F5;
+      border-color: var(--ink);
+    }
+    .btn-primary:hover { background: #332C27; }
+    .btn-gold {
+      background: var(--gold);
+      color: #FFFFFF;
+      border-color: var(--gold);
+    }
+    .btn-gold:hover { background: #9C6E2E; }
+    .btn:disabled { opacity: 0.55; cursor: wait; }
+    .status-line {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 8px;
+      min-height: 18px;
+    }
+    .tester {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-top: 26px;
+    }
+    .tester label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .tester textarea {
+      width: 100%;
+      min-height: 70px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      resize: vertical;
+    }
+    .note-box {
+      margin-top: 26px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px dashed rgba(179, 128, 56, 0.45);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .note-box strong { color: var(--ink); }
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">KōAN Global · Audición Privada</div>
+      <h1>Casting de Voces de Kōan Sensei</h1>
+      <p class="subtitle">
+        Pulsa <strong>Play</strong> directamente en cada muestra (sin inicio de sesión) y compáralas al instante con la voz original de <strong>Kai</strong>. Todas están dirigidas en español de España, tono más grave, sereno y ligeramente susurrante.
+      </p>
+    </header>
+
+    <!-- REFERENCIA REAL DE KAI -->
+    <section class="ref-card">
+      <div>
+        <span class="ref-tag">Referencia Original · 0 € por reproducción</span>
+        <h2>Kai — Voz real (Nadi Shodhana en R2)</h2>
+        <p>
+          Esta es la voz real de Kai que ya suena en el vídeo de respiración de la app. Úsala aquí mismo como referencia para elegir la voz interactiva de <strong>Kōan Sensei</strong> que más se le acerque.
+        </p>
+        <div style="font-size: 12px; color: #E2BE82;">
+          Pulsa Play en el vídeo para escuchar a Kai y luego compara abajo ↓
+        </div>
+      </div>
+      <video
+        class="ref-video"
+        controls
+        playsinline
+        preload="metadata"
+        poster="https://pub-90dc07fe02c3431b9140840cc3bb1b99.r2.dev/video/respiracion/nadi-shodhana-kai-thumb.jpg"
+        src="https://pub-90dc07fe02c3431b9140840cc3bb1b99.r2.dev/video/respiracion/nadi-shodhana-kai-respiracion-alterna.mp4">
+      </video>
+    </section>
+
+    <!-- CANDIDATAS LISTAS YA (OPENAI WHISPERY ES-ES) -->
+    <h2 class="section-title">1. Voces listas para escuchar ahora mismo (OpenAI · Español de España)</h2>
+    <p class="section-sub">
+      Ya funcionan hoy mismo en producción sin añadir ninguna clave nueva ni coste extra de HeyGen.
+    </p>
+
+    <div class="grid">
+      <article class="card featured">
+        <div class="card-top">
+          <h3 class="voice-name">Onyx · Grave y susurrante</h3>
+          <div class="badges">
+            <span class="badge badge-gold">★ Más grave</span>
+            <span class="badge badge-muted">Voz Estándar (Chat)</span>
+          </div>
+        </div>
+        <p class="desc">
+          El timbre masculino más profundo, pausado y susurrante de OpenAI. Muy cercano al registro grave y meditativo de Kai para mensajes de voz en el chat.
+        </p>
+        <audio controls preload="metadata" src="audio/onyx.mp3"></audio>
+        <div class="actions">
+          <button class="btn" onclick="testLive('onyx', this)">Probar con mi frase de abajo</button>
+          <span class="status-line" id="st-onyx"></span>
+        </div>
+      </article>
+
+      <article class="card featured">
+        <div class="card-top">
+          <h3 class="voice-name">Ash · Profunda, cercana y susurrante</h3>
+          <div class="badges">
+            <span class="badge badge-gold">★ Top Voz en Directo</span>
+            <span class="badge badge-sage">Compatible Directo &lt;0,4 s + Chat</span>
+          </div>
+        </div>
+        <p class="desc">
+          Voz masculina madura, templada y ligeramente rasgada/susurrante. Funciona tanto en <strong>conversación en directo (WebRTC &lt;0,4 s)</strong> como en respuestas de audio del chat.
+        </p>
+        <audio controls preload="metadata" src="audio/ash.mp3"></audio>
+        <div class="actions">
+          <button class="btn" onclick="testLive('ash', this)">Probar con mi frase de abajo</button>
+          <span class="status-line" id="st-ash"></span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3 class="voice-name">Ballad · Íntima, suave y envolvente</h3>
+          <div class="badges">
+            <span class="badge badge-sage">Compatible Directo &lt;0,4 s + Chat</span>
+          </div>
+        </div>
+        <p class="desc">
+          Registro suave, calmado y muy cercano, con un punto susurrado y cálido. Ideal si buscas menos peso vocal que Onyx/Ash y máxima serenidad.
+        </p>
+        <audio controls preload="metadata" src="audio/ballad.mp3"></audio>
+        <div class="actions">
+          <button class="btn" onclick="testLive('ballad', this)">Probar con mi frase de abajo</button>
+          <span class="status-line" id="st-ballad"></span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3 class="voice-name">Echo · Barítono cálido y sereno</h3>
+          <div class="badges">
+            <span class="badge badge-sage">Compatible Directo &lt;0,4 s + Chat</span>
+          </div>
+        </div>
+        <p class="desc">
+          Barítono limpio, estable y sereno en español de España, dirigido ahora con ritmo más pausado y suave.
+        </p>
+        <audio controls preload="metadata" src="audio/echo.mp3"></audio>
+        <div class="actions">
+          <button class="btn" onclick="testLive('echo', this)">Probar con mi frase de abajo</button>
+          <span class="status-line" id="st-echo"></span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3 class="voice-name">Cedar · Voz actual (Referencia)</h3>
+          <div class="badges">
+            <span class="badge badge-muted">Activa ahora mismo</span>
+          </div>
+        </div>
+        <p class="desc">
+          La voz que estaba configurada hasta ahora (ya con la nueva dirección más susurrante), para que puedas comparar la diferencia frente a Onyx, Ash, Ballad y Echo.
+        </p>
+        <audio controls preload="metadata" src="audio/cedar.mp3"></audio>
+        <div class="actions">
+          <button class="btn" onclick="testLive('cedar', this)">Probar con mi frase de abajo</button>
+          <span class="status-line" id="st-cedar"></span>
+        </div>
+      </article>
+    </div>
+
+    <!-- CANDIDATAS GOOGLE AI GEMINI -->
+    <h2 class="section-title">2. Propuesta Google AI (Gemini TTS · Graves y susurrantes)</h2>
+    <p class="section-sub">
+      Son nuestras candidatas estrella en <strong>Google AI</strong> por ser más graves/susurrantes y <strong>5–8× más económicas</strong> que OpenAI Realtime (con capa gratuita en Google AI Studio). El backend <code>sensei-consumer</code> v13 ya las tiene programadas.
+    </p>
+
+    <div class="grid">
+      <article class="card featured">
+        <div class="card-top">
+          <h3 class="voice-name">Enceladus · Breathy Lower (Susurrante y grave)</h3>
+          <div class="badges">
+            <span class="badge badge-gold">★ Favorita Google AI</span>
+            <span class="badge badge-muted">Gemini 2.5 Flash TTS</span>
+          </div>
+        </div>
+        <p class="desc">
+          Voz masculina de registro grave con aire/susurro natural («Breathy»). Es la más parecida al tono íntimo y meditativo de Kai en Google AI.
+        </p>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="testLive('gemini:Enceladus', this)">Escuchar Enceladus aquí</button>
+          <a class="btn" href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener">Abrir gratis en Google AI Studio ↗</a>
+        </div>
+        <div class="status-line" id="st-gemini-Enceladus"></div>
+        <audio id="audio-gemini-Enceladus" controls style="display:none; margin-top:10px;"></audio>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3 class="voice-name">Algenib · Gravelly Lower (Grave y madura)</h3>
+          <div class="badges">
+            <span class="badge badge-muted">Gemini 2.5 Flash TTS</span>
+          </div>
+        </div>
+        <p class="desc">
+          Voz grave con textura aterciopelada («Gravelly»), presencia de hombre maduro sereno y muy natural en español de España.
+        </p>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="testLive('gemini:Algenib', this)">Escuchar Algenib aquí</button>
+          <a class="btn" href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener">Abrir gratis en Google AI Studio ↗</a>
+        </div>
+        <div class="status-line" id="st-gemini-Algenib"></div>
+        <audio id="audio-gemini-Algenib" controls style="display:none; margin-top:10px;"></audio>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3 class="voice-name">Charon · Informative Lower (Grave y magistral)</h3>
+          <div class="badges">
+            <span class="badge badge-muted">Gemini 2.5 Flash TTS</span>
+          </div>
+        </div>
+        <p class="desc">
+          Grave, limpia, pausada y muy equilibrada; transmite serenidad y criterio sin perder calidez.
+        </p>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="testLive('gemini:Charon', this)">Escuchar Charon aquí</button>
+          <a class="btn" href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener">Abrir gratis en Google AI Studio ↗</a>
+        </div>
+        <div class="status-line" id="st-gemini-Charon"></div>
+        <audio id="audio-gemini-Charon" controls style="display:none; margin-top:10px;"></audio>
+      </article>
+    </div>
+
+    <!-- PROBADOR DE FRASE LIBRE -->
+    <section class="tester">
+      <label for="custom-phrase">Probador de frase libre en directo</label>
+      <textarea id="custom-phrase">Buenas noches. Deja que los hombros caigan despacio, inhala profundo por la nariz y cuéntame cómo te sientes hoy.</textarea>
+      <div style="font-size: 12px; color: var(--muted); margin-top: 8px;">
+        Edita el texto y pulsa <strong>«Probar con mi frase de abajo»</strong> en cualquiera de las voces superiores.
+      </div>
+      <audio id="live-player" controls style="display:none; margin-top:12px;"></audio>
+      <div class="status-line" id="live-status"></div>
+    </section>
+
+    <div class="note-box">
+      <strong>Nota de costes (0 € en HeyGen):</strong> No se ha conectado ninguna clave de HeyGen a Supabase. Los vídeos de Kai en R2 tienen <strong>0 € por reproducción</strong>. Si quieres oír <strong>Enceladus / Algenib / Charon</strong> directamente dentro de esta página, solo dime <em>«conecta Gemini»</em> y guardamos tu <code>GEMINI_API_KEY</code> gratuita de Google AI Studio en Supabase Secrets.
+    </div>
+
+    <footer>
+      KōAN Global · Casting Oficial de Kōan Sensei · Solo uso interno de Dirección
+    </footer>
+  </main>
+
+  <script>
+    const ENDPOINT = 'https://owyfrsxybrcxxfatfacq.supabase.co/functions/v1/sensei-consumer';
+    const ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im93eWZyc3h5YnJjeHhmYXRmYWNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTMwMzE4MTEsImV4cCI6MjEwODYwNzgxMX0.nMHqVONDbjv2R6mnrU7mz-AoFnu3ijNKq1pC8TgDpdk';
+
+    // Ensure only one audio/video plays at a time
+    document.addEventListener('play', (e) => {
+      const target = e.target;
+      if (target.tagName !== 'AUDIO' && target.tagName !== 'VIDEO') return;
+      document.querySelectorAll('audio, video').forEach((el) => {
+        if (el !== target && !el.paused) el.pause();
+      });
+    }, true);
+
+    async function testLive(voice, btn) {
+      const phrase = (document.getElementById('custom-phrase').value || '').trim();
+      if (!phrase) return;
+      const safeId = voice.replace(':', '-');
+      const st = document.getElementById('st-' + safeId) || document.getElementById('live-status');
+      const isGemini = voice.startsWith('gemini:');
+      const targetAudio = isGemini
+        ? document.getElementById('audio-' + safeId)
+        : document.getElementById('live-player');
+
+      const oldText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Generando audio…';
+      if (st) st.textContent = 'Sintetizando voz en español de España…';
+
+      try {
+        const res = await fetch(ENDPOINT, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'apikey': ANON_KEY,
+            'Authorization': 'Bearer ' + ANON_KEY
+          },
+          body: JSON.stringify({ mode: 'tts', text: phrase, voice, lang: 'es' })
+        });
+        const data = await res.json();
+        if (!data.ok || !data.audioBase64) {
+          if (data.reason === 'NO_GEMINI_API_KEY') {
+            if (st) st.innerHTML = 'Pendiente de guardar <code>GEMINI_API_KEY</code> en Supabase Secrets (o pruébala gratis en Google AI Studio ↗).';
+          } else {
+            if (st) st.textContent = 'No se pudo generar (' + (data.reason || res.status) + ').';
+          }
+          return;
+        }
+        const mime = data.mimeType || 'audio/mpeg';
+        const src = 'data:' + mime + ';base64,' + data.audioBase64;
+        targetAudio.src = src;
+        targetAudio.style.display = 'block';
+        await targetAudio.play();
+        if (st) st.textContent = 'Reproduciendo ' + voice + ' (' + (data.latencyMs || '?') + ' ms)';
+      } catch (err) {
+        if (st) st.textContent = 'Error de conexión: ' + err.message;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = oldText;
+      }
+    }
+  </script>
+</body>
+</html>
