@@ -1,1 +1,0 @@
-import"./rolldown-runtime-pP25SEvz.js";import{Sa as e,_a as t,t as n}from"./dist-CacbbYai.js";import{t as r}from"./index-BSCJ_WJO.js";e();var i=t(),a=({onNavigateToSimulator:e})=>(0,i.jsx)(n,{variant:`ceo`,supabaseClient:r,onNavigateToSimulator:e});export{a as SenseiConversationsAuditView};
