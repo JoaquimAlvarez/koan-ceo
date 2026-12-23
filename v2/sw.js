@@ -1,5 +1,5 @@
-// KōAN Consumer App — Service Worker PWA v4 (Design Lock v1.1 + Real Offline Rituals Cache)
-const CACHE_NAME = 'koan-app-v1-1-design-lock';
+// KōAN Consumer App — Service Worker PWA v5 (V2 Espejito 3-Category Unified + Real Offline Rituals Cache)
+const CACHE_NAME = 'koan-app-v2-espejito-3cat';
 const OFFLINE_RITUALS_CACHE = 'koan-offline-rituals-v1';
 
 self.addEventListener('install', () => {
