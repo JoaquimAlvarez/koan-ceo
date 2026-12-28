@@ -1,0 +1,126 @@
+{
+  "locked": true,
+  "count": 12,
+  "assets": [
+    {
+      "key": "scan",
+      "label": "Escanear comida (3-en-1)",
+      "source_filename": "qf_escanear_comida_1798486428976.jpg",
+      "source_sha256": "a24cc2faa8db2c21fd8f8037d1099fa5ab533e680b78dc238e7febab8bf884b6",
+      "webp_asset": "./assets/quick-actions/qf_scan.webp",
+      "webp_sha256": "e32d525cf4e2ae1317cb53340986947e515128bcd31e946ecc51c4117354f563",
+      "webp_size_kb": 71.0,
+      "quality": 84
+    },
+    {
+      "key": "espejito",
+      "label": "Abrir Espejito",
+      "source_filename": "qf_espejito_ar_1798486426865.jpg",
+      "source_sha256": "d7e69d415d54bd529e3985a006012b6fd345da2ee21f22b967eb83d97e73156f",
+      "webp_asset": "./assets/quick-actions/qf_espejito.webp",
+      "webp_sha256": "2ed92476f3bb9e2bce9c47d1f0012285c56ec739afc952e91e4ab151f0143617",
+      "webp_size_kb": 41.4,
+      "quality": 84
+    },
+    {
+      "key": "breathe",
+      "label": "Pausa, respirar 2 minutos",
+      "source_filename": "qf_respirar_2min_1798486426886.jpg",
+      "source_sha256": "8da9d25408d89a4717b9a3171b4ca711e1cce886011e76698d4961c378b7726f",
+      "webp_asset": "./assets/quick-actions/qf_breathe.webp",
+      "webp_sha256": "7079ad9540def9c9d67ea2d830ff3fb7df4e1061e59069d20e5efa496695be6c",
+      "webp_size_kb": 58.4,
+      "quality": 84
+    },
+    {
+      "key": "mtc",
+      "label": "Mapa interactivo de Medicina Tradicional China",
+      "source_filename": "qf_mapa_mtc_1798486436775.jpg",
+      "source_sha256": "3429b1672e9d59c388d8d2795cfe3da2c66d5c782524e183ae3a6f06037a715d",
+      "webp_asset": "./assets/quick-actions/qf_mtc.webp",
+      "webp_sha256": "e680112a84a73f238069f8e4ecd9d9ce82297eeb28d15af16278e4e33b6a544e",
+      "webp_size_kb": 41.4,
+      "quality": 84
+    },
+    {
+      "key": "viaje",
+      "label": "Modo Viaje (KōAN CLUB vidrieras)",
+      "source_filename": "qf_modo_viaje_koan_club.jpg",
+      "source_sha256": "4effd3658c70bb84f886e791bbac22902d3d7102e7343e7135d33d6ce004b828",
+      "webp_asset": "./assets/quick-actions/qf_viaje.webp",
+      "webp_sha256": "61c35162e0384d43b2befd79009d650733661421b48c208ca216d1720bce8d54",
+      "webp_size_kb": 73.3,
+      "quality": 84
+    },
+    {
+      "key": "compra",
+      "label": "Mi Lista de la Compra KōAN",
+      "source_filename": "qf_lista_compra_1798486426933.jpg",
+      "source_sha256": "39a8a775ec95ef16df101b216caa01c0dec1f06e0d765190e0210a36b9344aa9",
+      "webp_asset": "./assets/quick-actions/qf_compra.webp",
+      "webp_sha256": "7dae589c9e7c0352448b6ff5e050e954af4ab3f60d00ec5c16553ddf31dfab83",
+      "webp_size_kb": 109.0,
+      "quality": 84
+    },
+    {
+      "key": "qr",
+      "label": "Pasaporte KōAN · Check-in QR (fondo banner)",
+      "source_filename": "qf_pasaporte_qr_1798486479491.jpg",
+      "source_sha256": "b76264b826c5a4c2fb842cd670593ee91cd830651aa27e98082209b9ef066623",
+      "webp_asset": "./assets/quick-actions/qf_qr.webp",
+      "webp_sha256": "bbc4c4e416260bc04dfbc23a288da78fb9271949fb203c4a77e2ca25fb5f0435",
+      "webp_size_kb": 40.9,
+      "quality": 84
+    },
+    {
+      "key": "invitar",
+      "label": "Invitar a una amiga",
+      "source_filename": "qf_embajadoras_1798486470509.jpg",
+      "source_sha256": "c5aad22aa6b05762ece8eda53920ad324ba103a6dbcc86bfd6d43c784dd90479",
+      "webp_asset": "./assets/quick-actions/qf_invitar.webp",
+      "webp_sha256": "9d72b527b30c0e9ccb3bb361c361e303830ef964f070961de4af5fb53b368f65",
+      "webp_size_kb": 114.6,
+      "quality": 84
+    },
+    {
+      "key": "regalar",
+      "label": "Regalar KōAN",
+      "source_filename": "qf_regalar_koan_luxe_1798488487117.jpg",
+      "source_sha256": "313cd321c36ebfce454df740b8563ce6cb7a115b022f7c1e4a45c386d5fe0e6f",
+      "webp_asset": "./assets/quick-actions/qf_regalar.webp",
+      "webp_sha256": "16cd6a805fc21a105f36829a144f94c64e83510adaacfba2ebbfc05736c77c5c",
+      "webp_size_kb": 69.5,
+      "quality": 84
+    },
+    {
+      "key": "centro",
+      "label": "Propón un centro KōAN (vertical diagonal)",
+      "source_filename": "qf_propon_centro_vertical_1798488512623.jpg",
+      "source_sha256": "9fd097fe4be6b71a2280a501f41df526042fa20e9e5bd9cb15eb96bd79aac41c",
+      "webp_asset": "./assets/quick-actions/qf_centro.webp",
+      "webp_sha256": "161aa5697694df6685da84bed070c52b71fa2760585033c0d3a253a40d57ca56",
+      "webp_size_kb": 74.0,
+      "quality": 84
+    },
+    {
+      "key": "embajadoras",
+      "label": "Embajadoras KōAN",
+      "source_filename": "qf_embajadora_vip_1798487904938.jpg",
+      "source_sha256": "3118fcc8ea935e4905db65bc4387a70123045d443d81be522ca99aed34c21694",
+      "webp_asset": "./assets/quick-actions/qf_embajadoras.webp",
+      "webp_sha256": "799c906e316d3759919bbd6ce88eb77dc657eb1457163915930c322642384d1d",
+      "webp_size_kb": 70.9,
+      "quality": 84
+    },
+    {
+      "key": "terapeuta",
+      "label": "¿Quieres ser Terapeuta KōAN?",
+      "source_filename": "qf_terapeuta_koan_1798487903270.jpg",
+      "source_sha256": "f94dd7264b0ce22c10329b3a0acb41946b7fc3e7086d82c85ba09a4134d858a0",
+      "webp_asset": "./assets/quick-actions/qf_terapeuta.webp",
+      "webp_sha256": "9314173b5fec36e532c9d80977fdfe100f6d7b0b4cd777894e0e09c347b38bf2",
+      "webp_size_kb": 45.3,
+      "quality": 84
+    }
+  ]
+}
