@@ -48,14 +48,14 @@
     },
     {
       "key": "viaje",
-      "label": "Modo Viaje (Ventanilla avión perfil derecho · Propuesta 2N-A aprobada)",
-      "source_filename": "viaje_2n_perfil_puro_1798501577348.jpg",
-      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_viaje_2NA_approved_original.jpg",
-      "source_sha256": "f8d98f85eabfa09ed33f9488726948f333b5d8814834e4427a22659331304791",
+      "label": "Modo Viaje (Tríptico avión + tren + crucero · Original aprobado por Dirección)",
+      "source_filename": "media_1798542045596_58e32bee.jpg",
+      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_viaje_user_approved_original.jpg",
+      "source_sha256": "5f88ee50b8f852f4c3a58b4159530f572f35cb612cff14eb54a5b85f7088d94f",
       "webp_asset": "./assets/quick-actions/qf_viaje.webp",
-      "webp_sha256": "b32065bcf98666417d66ae28c07075e56584070d4ffd13bcd3e6770fc42d0e7c",
-      "webp_size_kb": 62.8,
-      "dimensions": "960x720",
+      "webp_sha256": "29dec76b5ffd5a4719ecc11eb1debec9076c732f0723535d1561fba47c5f69b3",
+      "webp_size_kb": 77.9,
+      "dimensions": "1024x676",
       "quality": 84
     },
     {
