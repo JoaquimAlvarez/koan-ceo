@@ -34,12 +34,12 @@
     },
     {
       "key": "mtc",
-      "label": "Mapa interactivo de Medicina Tradicional China",
-      "source_filename": "qf_mapa_mtc_1798486436775.jpg",
-      "source_sha256": "3429b1672e9d59c388d8d2795cfe3da2c66d5c782524e183ae3a6f06037a715d",
+      "label": "Puntos de equilibrio (V3 · Maniquí escultórico asexual + 中醫)",
+      "source_filename": "mtc_p17b_v3_mannequin_photo_1798500094704.jpg",
+      "source_sha256": "8c566f04096be6249ad6fcda0bfb4b4ea24d96aa3d16e885c30c536ce9516aef",
       "webp_asset": "./assets/quick-actions/qf_mtc.webp",
-      "webp_sha256": "e680112a84a73f238069f8e4ecd9d9ce82297eeb28d15af16278e4e33b6a544e",
-      "webp_size_kb": 41.4,
+      "webp_sha256": "af8c77b6d337baf6d41833b5eceb414e1ea287a4f9ae902b3d6b8cc549d226df",
+      "webp_size_kb": 22.0,
       "quality": 84
     },
     {
