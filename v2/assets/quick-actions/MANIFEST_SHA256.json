@@ -4,22 +4,26 @@
   "assets": [
     {
       "key": "scan",
-      "label": "Escanear comida (3-en-1)",
-      "source_filename": "qf_escanear_comida_1798486428976.jpg",
-      "source_sha256": "a24cc2faa8db2c21fd8f8037d1099fa5ab533e680b78dc238e7febab8bf884b6",
+      "label": "Escanear comida (3-en-1 · Propuesta 1B aprobada)",
+      "source_filename": "tile_proposals_v2_comida_propuesta_2_1798498735621.jpg",
+      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_scan_1B_approved_original.jpg",
+      "source_sha256": "7735da3112788bcfed759d51245f76ea6b1cca74bebb6073a8218b6d34b96ed2",
       "webp_asset": "./assets/quick-actions/qf_scan.webp",
-      "webp_sha256": "e32d525cf4e2ae1317cb53340986947e515128bcd31e946ecc51c4117354f563",
-      "webp_size_kb": 71.0,
+      "webp_sha256": "bf32c724e43923fdd9ed1353c77c9c0f8c88298ea95efa4f9c1a98bf9504162c",
+      "webp_size_kb": 99.6,
+      "dimensions": "1100x619",
       "quality": 84
     },
     {
       "key": "espejito",
-      "label": "Abrir Espejito",
-      "source_filename": "qf_espejito_ar_1798486426865.jpg",
-      "source_sha256": "d7e69d415d54bd529e3985a006012b6fd345da2ee21f22b967eb83d97e73156f",
+      "label": "Abrir Espejito (AR sobre el hombro KōAN · Propuesta 3F-1 aprobada)",
+      "source_filename": "espejito_ar_koan_1_1798537299581.jpg",
+      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_espejito_3F1_approved_original.jpg",
+      "source_sha256": "0f8e15b5df7e75026211c8f18cd24cf64a48dcd980d48fec2982da51f4799ff1",
       "webp_asset": "./assets/quick-actions/qf_espejito.webp",
-      "webp_sha256": "2ed92476f3bb9e2bce9c47d1f0012285c56ec739afc952e91e4ab151f0143617",
-      "webp_size_kb": 41.4,
+      "webp_sha256": "504c03294e671e6ae0d9354564dc5ead8918d316020590c7725dc9e9ee325350",
+      "webp_size_kb": 44.7,
+      "dimensions": "720x960",
       "quality": 84
     },
     {
@@ -44,12 +48,14 @@
     },
     {
       "key": "viaje",
-      "label": "Modo Viaje (KōAN CLUB vidrieras)",
-      "source_filename": "qf_modo_viaje_koan_club.jpg",
-      "source_sha256": "4effd3658c70bb84f886e791bbac22902d3d7102e7343e7135d33d6ce004b828",
+      "label": "Modo Viaje (Ventanilla avión perfil derecho · Propuesta 2N-A aprobada)",
+      "source_filename": "viaje_2n_perfil_puro_1798501577348.jpg",
+      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_viaje_2NA_approved_original.jpg",
+      "source_sha256": "f8d98f85eabfa09ed33f9488726948f333b5d8814834e4427a22659331304791",
       "webp_asset": "./assets/quick-actions/qf_viaje.webp",
-      "webp_sha256": "61c35162e0384d43b2befd79009d650733661421b48c208ca216d1720bce8d54",
-      "webp_size_kb": 73.3,
+      "webp_sha256": "b32065bcf98666417d66ae28c07075e56584070d4ffd13bcd3e6770fc42d0e7c",
+      "webp_size_kb": 62.8,
+      "dimensions": "960x720",
       "quality": 84
     },
     {
@@ -122,5 +128,6 @@
       "webp_size_kb": 45.3,
       "quality": 84
     }
-  ]
+  ],
+  "updated_at": "2026-12-29"
 }
