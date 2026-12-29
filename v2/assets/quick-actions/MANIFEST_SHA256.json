@@ -60,13 +60,15 @@
     },
     {
       "key": "compra",
-      "label": "Mi Lista de la Compra KōAN",
-      "source_filename": "qf_lista_compra_1798486426933.jpg",
-      "source_sha256": "39a8a775ec95ef16df101b216caa01c0dec1f06e0d765190e0210a36b9344aa9",
+      "label": "Lista de la compra (Original aprobado por Dirección)",
+      "source_filename": "media_1798544049936_63021ea2.jpg",
+      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_compra_user_approved_original.jpg",
+      "source_sha256": "91172801685611272a9a34767fe6169605328e54fd95532b6289bbf8ba5c3fc1",
       "webp_asset": "./assets/quick-actions/qf_compra.webp",
-      "webp_sha256": "7dae589c9e7c0352448b6ff5e050e954af4ab3f60d00ec5c16553ddf31dfab83",
-      "webp_size_kb": 109.0,
-      "quality": 84
+      "webp_sha256": "814709c00cbe25b2b57ca7a05aa090bb9e4a7c4add22617dd07f613c4a584bd4",
+      "webp_size_kb": 97.6,
+      "dimensions": "1024x678",
+      "quality": 80
     },
     {
       "key": "qr",
