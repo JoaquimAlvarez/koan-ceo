@@ -28,12 +28,14 @@
     },
     {
       "key": "breathe",
-      "label": "Pausa, respirar 2 minutos",
-      "source_filename": "qf_respirar_2min_1798486426886.jpg",
-      "source_sha256": "8da9d25408d89a4717b9a3171b4ca711e1cce886011e76698d4961c378b7726f",
+      "label": "Pausa, respirar 2 minutos (Perfil respiración + reloj de arena + 2:00 · Original aprobado por Dirección)",
+      "source_filename": "media_1798546203822_f79d7b47.jpg",
+      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_breathe_user_approved_original.jpg",
+      "source_sha256": "d39ccfb4a46cc0326b24c03e942ec160aad7d681be7ecc6ce052a8a533c3f3df",
       "webp_asset": "./assets/quick-actions/qf_breathe.webp",
-      "webp_sha256": "7079ad9540def9c9d67ea2d830ff3fb7df4e1061e59069d20e5efa496695be6c",
-      "webp_size_kb": 58.4,
+      "webp_sha256": "7e4d915cc29974e2a2ad22545bfe6d0d8edcfb9225196ccee01c4208101eb574",
+      "webp_size_kb": 31.0,
+      "dimensions": "960x720",
       "quality": 84
     },
     {
