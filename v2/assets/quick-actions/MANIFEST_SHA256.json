@@ -48,14 +48,14 @@
     },
     {
       "key": "viaje",
-      "label": "Modo Viaje (Tríptico avión + tren + crucero · Original aprobado por Dirección)",
-      "source_filename": "media_1798542045596_58e32bee.jpg",
-      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_viaje_user_approved_original.jpg",
-      "source_sha256": "5f88ee50b8f852f4c3a58b4159530f572f35cb612cff14eb54a5b85f7088d94f",
+      "label": "Modo Viaje (Tríptico full-bleed avión + tren + crucero · Original aprobado por Dirección)",
+      "source_filename": "media_1798542556928_1cd9aad6.jpg",
+      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_viaje_fullbleed_approved_original.jpg",
+      "source_sha256": "429cb24b5fc83ae76b6831d5539cf5da0381f444dd959154025af1dc08177ae3",
       "webp_asset": "./assets/quick-actions/qf_viaje.webp",
-      "webp_sha256": "29dec76b5ffd5a4719ecc11eb1debec9076c732f0723535d1561fba47c5f69b3",
-      "webp_size_kb": 77.9,
-      "dimensions": "1024x676",
+      "webp_sha256": "dd9311c6173319cfcb4ecb8a7ba3754ffe9b7750b5363f8db11370c7859a1da5",
+      "webp_size_kb": 68.2,
+      "dimensions": "1024x683",
       "quality": 84
     },
     {
