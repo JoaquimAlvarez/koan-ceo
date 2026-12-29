@@ -4,14 +4,14 @@
   "assets": [
     {
       "key": "scan",
-      "label": "Escanear comida (3-en-1 · Propuesta 1B aprobada)",
-      "source_filename": "tile_proposals_v2_comida_propuesta_2_1798498735621.jpg",
-      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_scan_1B_approved_original.jpg",
-      "source_sha256": "7735da3112788bcfed759d51245f76ea6b1cca74bebb6073a8218b6d34b96ed2",
+      "label": "Escanear comida (3-en-1 AR plato + menú + nevera · Original aprobado por Dirección)",
+      "source_filename": "media_1798545444450_9ba096f9.jpg",
+      "archived_original": "docs/design-system/approved-originals/quick-actions-2026-12-29/qf_scan_user_approved_original.jpg",
+      "source_sha256": "f2074af167c5343320b894fa87c165f3a90a07aca6076c18f673a3e035a5454b",
       "webp_asset": "./assets/quick-actions/qf_scan.webp",
-      "webp_sha256": "bf32c724e43923fdd9ed1353c77c9c0f8c88298ea95efa4f9c1a98bf9504162c",
-      "webp_size_kb": 99.6,
-      "dimensions": "1100x619",
+      "webp_sha256": "60cdb1193be93bfcc764a591b5c2162cd192d7dbc6cf56d0f0109e05a1026b75",
+      "webp_size_kb": 104.7,
+      "dimensions": "1120x630",
       "quality": 84
     },
     {
